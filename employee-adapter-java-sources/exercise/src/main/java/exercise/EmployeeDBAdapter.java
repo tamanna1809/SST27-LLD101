@@ -1,3 +1,4 @@
+package exercise;
 public class EmployeeDBAdapter implements Employee {
     private final EmployeeDB instance;
 
